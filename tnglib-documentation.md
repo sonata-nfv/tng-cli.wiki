@@ -7,6 +7,7 @@ tnglib Library documentation.
 [Functions](tnglib-documentation#tnglibfunctions-module)
 
 [Services](tnglib-documentation#tnglibservices-module)
+
 [SLAs](tnglib-documentation#tnglibslas-module)
 
 [Policies](tnglib-documentation#tnglibpolicies-module)
@@ -20,7 +21,7 @@ tnglib Library documentation.
 # tnglib.general module
 
 
-### tnglib.get_sp_path()
+#### tnglib.get_sp_path()
 Get the configured SP url.
 
 
