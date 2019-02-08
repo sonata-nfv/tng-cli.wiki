@@ -8,7 +8,7 @@
 * [Services](##-tnglib.services-module)
 * [SLAs](##-tnglib.slas-module)
 * [Policies](##-tnglib.policies-module)
-* [Slices](##-tnglib.slices-module)
+* [Slices](##tnglib.slices-module)
 * [Requests](##-tnglib.requests-module)
 * [Packages](##-tnglib.packages-module)
 
