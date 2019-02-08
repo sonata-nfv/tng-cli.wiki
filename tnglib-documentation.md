@@ -3,14 +3,14 @@
 
 ## Modules
 
-[General](##-tnglib.general-module)
-[Functions]
-[Services]
-[SLAs]
-[Policies]
-[Slices]
-[Requests]
-[Packages]
+* [General](##-tnglib.general-module)
+* [Functions](##-tnglib.functions-module)
+* [Services](##-tnglib.services-module)
+* [SLAs](##-tnglib.slas-module)
+* [Policies](##-tnglib.policies-module)
+* [Slices](##-tnglib.slices-module)
+* [Requests](##-tnglib.requests-module)
+* [Packages](##-tnglib.packages-module)
 
 ## Submodules
 
