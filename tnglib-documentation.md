@@ -3,7 +3,7 @@
 
 ## Modules
 
-* [General](##-tnglib.general-module)
+* [General](##tnglib.general-module)
 * [Functions](##-tnglib.functions-module)
 * [Services](##-tnglib.services-module)
 * [SLAs](##-tnglib.slas-module)
