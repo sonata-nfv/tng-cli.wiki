@@ -1,6 +1,6 @@
 tnglib Library documentation.
 
-## Submodules
+# Submodules
 
 [General](tnglib-documentation#tnglibgeneral-module)
 
@@ -17,7 +17,7 @@ tnglib Library documentation.
 
 [Packages](tnglib-documentation#tnglibpackages-module)
 
-## tnglib.general module
+# tnglib.general module
 
 
 ### tnglib.get_sp_path()
@@ -47,7 +47,7 @@ Check if SP is reachable.
 
     bool.
 
-## tnglib.functions module
+# tnglib.functions module
 
 
 #### tnglib.get_function_descriptor(function_descriptor_uuid)
@@ -105,7 +105,7 @@ Returns info on all available function instances.
     dictionaries. Each dictionary contains a vnfr.
 
 
-## tnglib.packages module
+# tnglib.packages module
 
 
 #### tnglib.get_package(package_uuid)
@@ -180,7 +180,7 @@ Uploads a package from file.
     the uuid of the uploaded package, or an error message.
 
 
-## tnglib.policies module
+# tnglib.policies module
 
 
 #### tnglib.attach_policy(policy_uuid, service_uuid, sla_uuid)
@@ -265,7 +265,7 @@ Returns info on a specific policy descriptor.
     containg a policy descriptor.
 
 
-## tnglib.requests module
+# tnglib.requests module
 
 
 #### tnglib.get_request(request_uuid)
@@ -331,7 +331,7 @@ Makes a request to terminate a service.
     the uuid of the terminated instance.
 
 
-## tnglib.services module
+# tnglib.services module
 
 
 #### tnglib.get_service_descriptor(service_descriptor_uuid)
@@ -389,7 +389,7 @@ Returns info on all available service instances.
     dictionaries. Each dictionary contains an nsr.
 
 
-## tnglib.slas module
+# tnglib.slas module
 
 
 #### tnglib.create_sla_template(templateName, nsd_uuid, expireDate, guaranteeId)
@@ -543,7 +543,7 @@ Returns the vaiolations for a specific SLA.
     template.
 
 
-## tnglib.slices module
+# tnglib.slices module
 
 
 #### tnglib.create_slice_template(path)
