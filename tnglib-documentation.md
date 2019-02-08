@@ -1,18 +1,22 @@
 # tnglib Documentation
 
-
-## Modules
+## Submodules
 
 [General](tnglib-documentation##tnglibgeneral-module)
-[Functions](tnglib-documentation##tnglibfunctions-module)
-[Services](tnglib-documentation##tnglibservices-module)
-[SLAs](tnglib-documentation##tnglibslas-module)
-[Policies](tnglib-documentation##tnglibpolicies-module)
-[Slices](tnglib-documentation##tnglibslices-module)
-[Requests](tnglib-documentation##tnglibrequests-module)
-[Packages](tnglib-documentation##tnglibpackages-module)
 
-## Submodules
+[Functions](tnglib-documentation##tnglibfunctions-module)
+
+[Services](tnglib-documentation##tnglibservices-module)
+
+[SLAs](tnglib-documentation##tnglibslas-module)
+
+[Policies](tnglib-documentation##tnglibpolicies-module)
+
+[Slices](tnglib-documentation##tnglibslices-module)
+
+[Requests](tnglib-documentation##tnglibrequests-module)
+
+[Packages](tnglib-documentation##tnglibpackages-module)
 
 ## tnglib.general module
 
