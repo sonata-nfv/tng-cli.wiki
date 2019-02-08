@@ -7,7 +7,6 @@
 [Functions](tnglib-documentation#tnglibfunctions-module)
 
 [Services](tnglib-documentation#tnglibservices-module)
-
 [SLAs](tnglib-documentation#tnglibslas-module)
 
 [Policies](tnglib-documentation#tnglibpolicies-module)
@@ -21,7 +20,7 @@
 ## tnglib.general module
 
 
-#### tnglib.env.get_sp_path()
+### tnglib.get_sp_path()
 Get the configured SP url.
 
 
@@ -31,7 +30,7 @@ Get the configured SP url.
 
 
 
-#### tnglib.env.set_sp_path(new_base_path)
+#### tnglib.set_sp_path(new_base_path)
 Set the path were the SP can be reached.
 
 
@@ -40,10 +39,18 @@ Set the path were the SP can be reached.
     **new_base_path** – SP url
 
 
+#### tnglib.sp_health_check()
+Check if SP is reachable.
+
+
+* **Returns**
+
+    bool.
+
 ## tnglib.functions module
 
 
-#### tnglib.functions.get_function_descriptor(function_descriptor_uuid)
+#### tnglib.get_function_descriptor(function_descriptor_uuid)
 Returns info on a specific function descriptor.
 
 
@@ -60,7 +67,7 @@ Returns info on a specific function descriptor.
 
 
 
-#### tnglib.functions.get_function_descriptors()
+#### tnglib.get_function_descriptors()
 Returns info on all available function descriptors.
 
 
@@ -71,7 +78,7 @@ Returns info on all available function descriptors.
 
 
 
-#### tnglib.functions.get_function_instance(function_instance_uuid)
+#### tnglib.get_function_instance(function_instance_uuid)
 Returns info on a specific function instance.
 
 
@@ -88,7 +95,7 @@ Returns info on a specific function instance.
 
 
 
-#### tnglib.functions.get_function_instances()
+#### tnglib.get_function_instances()
 Returns info on all available function instances.
 
 
@@ -98,22 +105,10 @@ Returns info on all available function instances.
     dictionaries. Each dictionary contains a vnfr.
 
 
-## tnglib.general module
-
-
-#### tnglib.general.sp_health_check()
-Check if SP is reachable.
-
-
-* **Returns**
-
-    bool.
-
-
 ## tnglib.packages module
 
 
-#### tnglib.packages.get_package(package_uuid)
+#### tnglib.get_package(package_uuid)
 Returns info on a specific package.
 
 
@@ -130,7 +125,7 @@ Returns info on a specific package.
 
 
 
-#### tnglib.packages.get_packages()
+#### tnglib.get_packages()
 Returns info on all available packages.
 
 
@@ -141,7 +136,7 @@ Returns info on all available packages.
 
 
 
-#### tnglib.packages.remove_all_packages()
+#### tnglib.remove_all_packages()
 Removes all packages from the catalogue.
 
 
@@ -152,7 +147,7 @@ Removes all packages from the catalogue.
 
 
 
-#### tnglib.packages.remove_package(package_uuid)
+#### tnglib.remove_package(package_uuid)
 Removes one package from the catalogue.
 
 
@@ -169,7 +164,7 @@ Removes one package from the catalogue.
 
 
 
-#### tnglib.packages.upload_package(pkg_path)
+#### tnglib.upload_package(pkg_path)
 Uploads a package from file.
 
 
@@ -188,7 +183,7 @@ Uploads a package from file.
 ## tnglib.policies module
 
 
-#### tnglib.policies.attach_policy(policy_uuid, service_uuid, sla_uuid)
+#### tnglib.attach_policy(policy_uuid, service_uuid, sla_uuid)
 Attaches a policy to a service and SLA.
 
 
@@ -209,7 +204,7 @@ Attaches a policy to a service and SLA.
 
 
 
-#### tnglib.policies.create_policy(path)
+#### tnglib.create_policy(path)
 Uploads a policy descriptor.
 
 
@@ -226,7 +221,7 @@ Uploads a policy descriptor.
 
 
 
-#### tnglib.policies.delete_policy(policy_uuid)
+#### tnglib.delete_policy(policy_uuid)
 Deletes a policy descriptor.
 
 
@@ -243,7 +238,7 @@ Deletes a policy descriptor.
 
 
 
-#### tnglib.policies.get_policies()
+#### tnglib.get_policies()
 Returns info on all available policiy descriptors.
 
 
@@ -254,7 +249,7 @@ Returns info on all available policiy descriptors.
 
 
 
-#### tnglib.policies.get_policy(policy_uuid)
+#### tnglib.get_policy(policy_uuid)
 Returns info on a specific policy descriptor.
 
 
@@ -273,7 +268,7 @@ Returns info on a specific policy descriptor.
 ## tnglib.requests module
 
 
-#### tnglib.requests.get_request(request_uuid)
+#### tnglib.get_request(request_uuid)
 Returns info on a specific request.
 
 
@@ -290,7 +285,7 @@ Returns info on a specific request.
 
 
 
-#### tnglib.requests.get_requests()
+#### tnglib.get_requests()
 Returns info on all requests.
 
 
@@ -301,7 +296,7 @@ Returns info on all requests.
 
 
 
-#### tnglib.requests.service_instantiate(service_uuid, sla_uuid=None)
+#### tnglib.service_instantiate(service_uuid, sla_uuid=None)
 Makes a request to instantiate a service.
 
 
@@ -320,7 +315,7 @@ Makes a request to instantiate a service.
 
 
 
-#### tnglib.requests.service_terminate(instance_uuid)
+#### tnglib.service_terminate(instance_uuid)
 Makes a request to terminate a service.
 
 
@@ -339,7 +334,7 @@ Makes a request to terminate a service.
 ## tnglib.services module
 
 
-#### tnglib.services.get_service_descriptor(service_descriptor_uuid)
+#### tnglib.get_service_descriptor(service_descriptor_uuid)
 Returns info on a specific service descriptor.
 
 
@@ -356,7 +351,7 @@ Returns info on a specific service descriptor.
 
 
 
-#### tnglib.services.get_service_descriptors()
+#### tnglib.get_service_descriptors()
 Returns info on all available service descriptors.
 
 
@@ -367,7 +362,7 @@ Returns info on all available service descriptors.
 
 
 
-#### tnglib.services.get_service_instance(service_instance_uuid)
+#### tnglib.get_service_instance(service_instance_uuid)
 Returns info on a specific service instance.
 
 
@@ -384,7 +379,7 @@ Returns info on a specific service instance.
 
 
 
-#### tnglib.services.get_service_instances()
+#### tnglib.get_service_instances()
 Returns info on all available service instances.
 
 
@@ -397,7 +392,7 @@ Returns info on all available service instances.
 ## tnglib.slas module
 
 
-#### tnglib.slas.create_sla_template(templateName, nsd_uuid, expireDate, guaranteeId)
+#### tnglib.create_sla_template(templateName, nsd_uuid, expireDate, guaranteeId)
 Generates an initial SLA template.
 
 
@@ -420,7 +415,7 @@ Generates an initial SLA template.
 
 
 
-#### tnglib.slas.delete_sla_template(sla_template_uuid)
+#### tnglib.delete_sla_template(sla_template_uuid)
 Deletes an SLA template.
 
 
@@ -437,7 +432,7 @@ Deletes an SLA template.
 
 
 
-#### tnglib.slas.get_agreements(nsi_uuid=None)
+#### tnglib.get_agreements(nsi_uuid=None)
 Returns info on all available SLA agreements.
 
 
@@ -454,7 +449,7 @@ Returns info on all available SLA agreements.
 
 
 
-#### tnglib.slas.get_detailed_agreement(sla_uuid, nsi_uuid)
+#### tnglib.get_detailed_agreement(sla_uuid, nsi_uuid)
 Returns info on a specific Agreement.
 
 
@@ -473,7 +468,7 @@ Returns info on a specific Agreement.
 
 
 
-#### tnglib.slas.get_sla_guarantees()
+#### tnglib.get_sla_guarantees()
 Returns info on all available SLA guarantees.
 
 
@@ -484,7 +479,7 @@ Returns info on all available SLA guarantees.
 
 
 
-#### tnglib.slas.get_sla_template(sla_uuid)
+#### tnglib.get_sla_template(sla_uuid)
 Returns info on all available SLA templates.
 
 
@@ -501,7 +496,7 @@ Returns info on all available SLA templates.
 
 
 
-#### tnglib.slas.get_sla_templates()
+#### tnglib.get_sla_templates()
 Returns info on all available SLA templates.
 
 
@@ -512,7 +507,7 @@ Returns info on all available SLA templates.
 
 
 
-#### tnglib.slas.get_violations(nsi_uuid=None)
+#### tnglib.get_violations(nsi_uuid=None)
 Returns info on all SLA violations.
 
 
@@ -529,7 +524,7 @@ Returns info on all SLA violations.
 
 
 
-#### tnglib.slas.get_violations_per_nsi_sla(sla_uuid, nsi_uuid)
+#### tnglib.get_violations_per_nsi_sla(sla_uuid, nsi_uuid)
 Returns the vaiolations for a specific SLA.
 
 
@@ -551,7 +546,7 @@ Returns the vaiolations for a specific SLA.
 ## tnglib.slices module
 
 
-#### tnglib.slices.create_slice_template(path)
+#### tnglib.create_slice_template(path)
 Creates a slice template.
 
 
@@ -568,7 +563,7 @@ Creates a slice template.
 
 
 
-#### tnglib.slices.delete_slice_template(slice_template_uuid)
+#### tnglib.delete_slice_template(slice_template_uuid)
 Deletes a specific slice template.
 
 
@@ -585,7 +580,7 @@ Deletes a specific slice template.
 
 
 
-#### tnglib.slices.get_slice_instance(slice_instance_uuid)
+#### tnglib.get_slice_instance(slice_instance_uuid)
 Returns info on a specific slice instance.
 
 
@@ -602,7 +597,7 @@ Returns info on a specific slice instance.
 
 
 
-#### tnglib.slices.get_slice_instances()
+#### tnglib.get_slice_instances()
 Returns info on all slice instances.
 
 
@@ -613,7 +608,7 @@ Returns info on all slice instances.
 
 
 
-#### tnglib.slices.get_slice_template(slice_template_uuid)
+#### tnglib.get_slice_template(slice_template_uuid)
 Returns info on a specific slice template.
 
 
@@ -630,7 +625,7 @@ Returns info on a specific slice template.
 
 
 
-#### tnglib.slices.get_slice_templates()
+#### tnglib.get_slice_templates()
 Returns info on all available slice templates.
 
 
