@@ -3,14 +3,14 @@
 
 ## Modules
 
-* [General](tnglib-documentation##tnglib.general-module)
-* [Functions](##-tnglib.functions-module)
-* [Services](##-tnglib.services-module)
-* [SLAs](##-tnglib.slas-module)
-* [Policies](##-tnglib.policies-module)
-* [Slices](##tnglib.slices-module)
-* [Requests](##-tnglib.requests-module)
-* [Packages](##-tnglib.packages-module)
+* * [General](tnglib-documentation##tnglibgeneral-module)
+* * [Functions](##-tnglibfunctions-module)
+* * [Services](##-tnglibservices-module)
+* * [SLAs](##-tnglibslas-module)
+* * [Policies](##-tnglibpolicies-module)
+* * [Slices](##tnglibslices-module)
+* * [Requests](##-tnglibrequests-module)
+* * [Packages](##-tnglibpackages-module)
 
 ## Submodules
 
