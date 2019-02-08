@@ -1,4 +1,4 @@
-# tnglib Documentation
+tnglib Library documentation.
 
 ## Submodules
 
