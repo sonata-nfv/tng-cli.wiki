@@ -1,6 +1,6 @@
-Welcome to the tng-cli wiki!
-
 <p align="center"><img src="https://github.com/sonata-nfv/tng-devops/wiki/images/sonata-5gtango-logo-500px.png" /></p>
+
+Welcome to the tng-cli wiki!
 
 This repository contains two python3 packages. 
 
@@ -9,4 +9,4 @@ This repository contains two python3 packages.
 
 [Installation and usage](https://github.com/sonata-nfv/tng-cli/blob/master/README.md)
 
-[tnglib Documentation](tnglib-documentation)
+[tnglib Documentation](https://tng-cli.readthedocs.io/en/latest/index.html)
